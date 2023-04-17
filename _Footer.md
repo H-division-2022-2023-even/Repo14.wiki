@@ -2,11 +2,11 @@ BOX SHIFTERS
 SL.NO|Electrical components|Mechanical components|Mechanism|link|
 |----|--------------------|--------------------|---------|------|
 1|motor, wires| shaft, shorter crank, three point link, two point link, pusher link, longer crank, connecting bar, reserve profile, profile, block, frame, connector, motor fixture|The main aim of this project is to fabricate the moving mechanism which can make methods easier to move boxes from one section to another while processing in factories . The model is supported by frame , motor fixture ,different linkage connections and mainly pusher links to for assembly of the products its also worked on automated timed mechanism|https://youtu.be/tDLof06nBjU|
-2|electric actuator|strain wave gearing, synchronous belt, tensioner, torque limiting cluctch, incremental encoder, slip-ring, torque compliant tube, electromagnetic brake, rotar, stator, harmonic reduction drive||https://youtu.be/wV-A0EWAepw|
+2|electric actuator|strain wave gearing, synchronous belt, tensioner, torque limiting cluctch, incremental encoder, slip-ring, torque compliant tube, electromagnetic brake, rotar, stator, harmonic reduction drive|The kinematic walker Comprises six legs that move Simultaneously to Provide motion. Each of synthesis six linkages are made of a four bar mechanism. These six legs move synchronously with several angular intervals in between them so that they give a walking motion just like a six-legged insect.|https://youtu.be/wV-A0EWAepw|
 3|motor|clutch shaft, main shaft, lay shaft, spring loaded ball, gear, shifter mechanism, brushes, synchroniser ring, reverse gear, second gear||https://youtu.be/7vMxmYONoL4|
-4|motor, electric actuator|steering column, drag link, drop link, spring pad, track rod, steering arm, axle beam eye, kingpin, stub axle, spring seats, double drop axle, fully drop axle||https://youtu.be/JNH1x0GJ5Mk|
+4|motor, electric actuator|steering column, drag link, drop link, spring pad, track rod, steering arm, axle beam eye, kingpin, stub axle, spring seats, double drop axle, fully drop axle|An axle assembly typically consists of the axle, hub, bearings and seals. In a rear-axle drive vehicle, this can be, and usually is, a solid steel axle assembly. The axle is splined at the end that fits into the rear differential and has the axle hub at the other end, complete with a straight, solid-steel axle between.|https://youtu.be/JNH1x0GJ5Mk|
 5|electrical system|silencer, brakes and braking system, universal point, fuel tank, universal point, wheels, propeller shaft, radiator, engine ,clutch and gear box, steering mechanism, frame, front suspension,shock absorber, petrol, hyraduallic pipe cables||https://youtu.be/yYxjGp8uAwY|
-6|ArduinoUNO(vcc(+),GND(-)),Breadboard,servo motor1(inferior),wires|Joystick,long shaft|------|https://youtu.be/OdwdwUPPms4|
+6|ArduinoUNO(vcc(+),GND(-)),Breadboard,servo motor1(inferior)|Joystick,long metal stick|-------|https://youtu.be/OdwdwUPPms4|
 7|
 
 
