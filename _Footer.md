@@ -6,7 +6,7 @@ SL.NO|Electrical components|Mechanical components|Mechanism|link|
 3|motor|clutch shaft, main shaft, lay shaft, spring loaded ball, gear, shifter mechanism, brushes, synchroniser ring, reverse gear, second gear||https://youtu.be/7vMxmYONoL4|
 4|motor, electric actuator|steering column, drag link, drop link, spring pad, track rod, steering arm, axle beam eye, kingpin, stub axle, spring seats, double drop axle, fully drop axle||https://youtu.be/JNH1x0GJ5Mk|
 5|electrical system|silencer, brakes and braking system, universal point, fuel tank, universal point, wheels, propeller shaft, radiator, engine ,clutch and gear box, steering mechanism, frame, front suspension,shock absorber, petrol, hyraduallic pipe cables||https://youtu.be/yYxjGp8uAwY|
-6|ArduinoUNO(vcc(+),GND(-)),Breadboard,servo motor1(inferior)|Joystick,long metal stick|-------|https://youtu.be/OdwdwUPPms4|
+6|ArduinoUNO(vcc(+),GND(-)),Breadboard,servo motor1(inferior),wires|Joystick,long shaft|------|https://youtu.be/OdwdwUPPms4|
 7|
 
 
