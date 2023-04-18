@@ -1,10 +1,11 @@
 # BOX SHIFTER
                             
                        PERTINENT INFORMATION GATHERING
-INFOORMATION GATHERED BY VINAYSHREE(01FE22BEC123)
+INFORMATION GATHERED BY VINAYSHREE(01FE22BEC123)
 |Sl.no|Electrical components|Mechanical components|Mechanism|Links|
 |-----|---------------------|---------------------|---------|-----|
 |1.| DC motor,Hilum board,DC battery | M.S Frame,linkages,steel stand,wooden pieces,Bearings | This is mainly used for transporting boxes automatically.It is driven through the main battery supply.The principle of box moving is to change circulatory motion or cyclic motion of the DC motor into translator motion with the help of levers and linkages through metal connecting rods.|https://youtu.be/q6JKnxX6CtY|
+
 INFORMATION GATHEREDD BY SANZANA(01FE22BCS026)
 1|motor, wires| shaft, shorter crank, three point link, two point link, pusher link, longer crank, connecting bar, reserve profile, profile, block, frame, connector, motor fixture|The main aim of this project is to fabricate the moving mechanism which can make methods easier to move boxes from one section to another while processing in factories . The model is supported by frame , motor fixture ,different linkage connections and mainly pusher links to for assembly of the products its also worked on automated timed mechanism|https://youtu.be/tDLof06nBjU|
 2|electric actuator|strain wave gearing, synchronous belt, tensioner, torque limiting cluctch, incremental encoder, slip-ring, torque compliant tube, electromagnetic brake, rotar, stator, harmonic reduction drive|The kinematic walker Comprises six legs that move Simultaneously to Provide motion. Each of synthesis six linkages are made of a four bar mechanism. These six legs move synchronously with several angular intervals in between them so that they give a walking motion just like a six-legged insect.|https://youtu.be/wV-A0EWAepw|
