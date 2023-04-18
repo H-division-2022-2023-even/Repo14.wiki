@@ -1,11 +1,11 @@
 # BOX SHIFTER
                             
                        PERTINENT INFORMATION GATHERING
-IDEAS BY VINAYSHREE(01FE22BEC123)
+INFOORMATION GATHERED BY VINAYSHREE(01FE22BEC123)
 |Sl.no|Electrical components|Mechanical components|Mechanism|Links|
 |-----|---------------------|---------------------|---------|-----|
 |1.| DC motor,Hilum board,DC battery | M.S Frame,linkages,steel stand,wooden pieces,Bearings | This is mainly used for transporting boxes automatically.It is driven through the main battery supply.The principle of box moving is to change circulatory motion or cyclic motion of the DC motor into translator motion with the help of levers and linkages through metal connecting rods.|https://youtu.be/q6JKnxX6CtY|
-IDEAS BY SANZANA(01FE22BCS026)
+INFORMATION GATHEREDD BY SANZANA(01FE22BCS026)
 1|motor, wires| shaft, shorter crank, three point link, two point link, pusher link, longer crank, connecting bar, reserve profile, profile, block, frame, connector, motor fixture|The main aim of this project is to fabricate the moving mechanism which can make methods easier to move boxes from one section to another while processing in factories . The model is supported by frame , motor fixture ,different linkage connections and mainly pusher links to for assembly of the products its also worked on automated timed mechanism|https://youtu.be/tDLof06nBjU|
 2|electric actuator|strain wave gearing, synchronous belt, tensioner, torque limiting cluctch, incremental encoder, slip-ring, torque compliant tube, electromagnetic brake, rotar, stator, harmonic reduction drive|The kinematic walker Comprises six legs that move Simultaneously to Provide motion. Each of synthesis six linkages are made of a four bar mechanism. These six legs move synchronously with several angular intervals in between them so that they give a walking motion just like a six-legged insect.|https://youtu.be/wV-A0EWAepw|
 3|motor|clutch shaft, main shaft, lay shaft, spring loaded ball, gear, shifter mechanism, brushes, synchroniser ring, reverse gear, second gear||https://youtu.be/7vMxmYONoL4|
@@ -33,7 +33,7 @@ In semi-forward chassis, a half portion of the engine is exactly in the driverâ€
 chassis according to fitting
 chassis according to fitting
 In bus chassis, the total engine is fitted in the driver cabin. It provides an increased floor area in the vehicle. The driver seat is just above the front wheel. Example: Busses and trucks.
-In most of vehicles, the engine is fitted at the front portion of chassis. The drive is only given to the front wheels. Example: Matador vehicles. In some vehicles, the engine is fitted at the back portion of the chassis. Example: Volkswagen cars, Leyland bus of England. In some vehicles, the engine may be fitted at the centre of the chassis. Example: Royal tiger world master buses of Delhi transport.
+In most of vehicles, the engine is fitted at the front portion of chassis. The drive is only given to the front wheels. Example: Matador vehicles. In some vehicles, the engine is fitted at the back portion of the chassis. Example: Volkswagen cars, Leyland bus of England. In some vehicles, the engine may be fitted at the centre of the chassis. Example: Royal tiger world master buses of Delhi transport.## 
 
 2. According to the number of wheels fitted in the vehicles and the number of driving wheels:
 
@@ -83,6 +83,14 @@ In order to increase the floor space to accommodate more goods and passengers, a
 9) Half- integral and Half-frame chassis:
 
 It is an improved form of chassis used in fiat of Padmani cars. In this chassis half-frame bolted to the floor of the vehicle is fixed at the front end, where the engine gearbox and front suspension is fixed. The rear portion of the floor functions as a frame for the vehicle body.
+
+INFORMATION GATHERED BY ADITYA SAI KRISHNA.E
+|Sl.no|Electrical components|Mechanical components|Mechanism|Links|
+|-----|---------------------|---------------------|---------|-----|
+|01|
+
+
+
 
 
 
