@@ -93,9 +93,7 @@ INFORMATION GATHERED BY ADITYA SAI KRISHNA.E(01FE22BCS029)
 |01|Arduino UNO,Connecting wires,Servo motor1(inferior),servo motor2(superior),Breadboard,battery|screw,nut bolt,acrylic sheet,Long rod shaft of desired length which will be connecter to servo motor 1|The whole setup is set on a basement which can be done with the help of acrylic sheet and then use some more  acrylic sheet to support the designed crane,connect the servo motor1 to the arduino uno and breadboard simultaneously and then connect a long shaft to the servo motor1 and the servo motor2 to breadboard and then arrange the setup.The mechanism used is LIFT MECHANISM.|https://youtu.be/OdwdwUPPms4|
 |02|Arduino uno,stepper motor,Battery|Nuts,screws,bolt nuts,nylon rods,acrylic sheet,bearing,Rexin sheet|Cut the acrylic sheet in different shapes like base,and cut in such a shape that it holds a dc motor and fix the base and dc motor with  nuts and screws,use the nylon rods and fix the bearings inside the nylon rods on one side and on the other side fix the circular shape acrylic sheet with a hole in center to fix it and connect these to the dc motor and place a rexin mat joining these two nylon rods and then control the speed  through the code and then place the setu and start the  setup and place a object on one side of the setup and then it can bs shifted to the otherside.The mechanism used is SHIFTING MECHANISM|https://youtu.be/o7VVmtX7SKs|
 
-
-
-
-
-
+INFORMATION GATHERED BY SHASHANK(01FE22BEC139)
+|Sl.no|Electrical components|Mechanical components|Mechanism|Links|
+|-----|---------------------|---------------------|---------|-----|
 
