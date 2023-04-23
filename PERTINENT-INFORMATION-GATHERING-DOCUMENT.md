@@ -96,4 +96,6 @@ INFORMATION GATHERED BY ADITYA SAI KRISHNA.E(01FE22BCS029)
 INFORMATION GATHERED BY SHASHANK(01FE22BEC139)
 |Sl.no|Electrical components|Mechanical components|Mechanism|Links|
 |-----|---------------------|---------------------|---------|-----|
+|01|Arduino uno, stepper motor, Battery| Rods, Supporting Frame, Screw & Mounts ,Vertical Frame| This system allows for bring stacked boxes upon one another to a flat line for transportation on horizontal sections. The accurately cutout sections allow the boxes to slide horizontally with accurate distance from one another since we use push based mechanism to push individual boxes with just one motor. So this allows to bring vertically stacked boxed into horizontal board as well as push them while keeping them at accurate distance from each other for further machining process to work accurately.|https://nevonprojects.com/push-based-box-transport-mechanism/|
+
 
