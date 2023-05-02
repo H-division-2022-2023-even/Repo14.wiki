@@ -1,0 +1,3 @@
+# Problem definition:
+***
+### Design a machine which is  semi-automatic and could also be capable of accomadating  technology for better and convinent usage and which works accurately as per the recommendations and demands of the users.The machine should be userfriendly and easily portable, cost-efficient as it should not exceed a cost of 5000 and also should also function accurately . the machine should be coustomised to have  sensors with a beep effect for indication and safety measure purposes .
