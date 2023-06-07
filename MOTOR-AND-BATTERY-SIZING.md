@@ -1,4 +1,6 @@
-### We know that F=m*g
+###  
+ We know that F=m*g
+### 
 where F is force,m is mass and g is gravitational force
 ### 
 T=F *r
